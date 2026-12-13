@@ -1,13 +1,13 @@
 {
-  "version": "0.58.0",
+  "version": "0.59.0",
   "description": "Kotlin-native UML and SysML 2 modelling DSL (command-line tool with bundled Java 21 runtime)",
   "homepage": "https://kuml.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kuml-dev/kUML/releases/download/v0.58.0/kuml-runtime-0.58.0-windows-x86_64.zip",
-      "hash": "eb1c786bf269823b4d260faab4171f0a0171627431dd65711db95e2bb6f1e200",
-      "extract_dir": "kuml-0.58.0"
+      "url": "https://github.com/kuml-dev/kUML/releases/download/v0.59.0/kuml-runtime-0.59.0-windows-x86_64.zip",
+      "hash": "17900384368e6b92a6be6d6a7d064c23cf7b095134c007691b07bc1e9fa2077a",
+      "extract_dir": "kuml-0.59.0"
     }
   },
   "bin": [
